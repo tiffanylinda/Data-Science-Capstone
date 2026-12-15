@@ -62,7 +62,13 @@ shiny::runApp("shiny_app")
 
 Or open `shiny_app/app.R` in RStudio and click "Run App". The app's data files are in `shiny_app/data/` (copies of `station_weather_sensitivity_geo.csv` and a daily file derived from `station_days.csv`).
 
-**Scatterplot matrices:** made in ShowMyData's *Correlation: Multiple Measures* app from `showmydata_export.csv` (colored by strength of correlation, statistics in the lower panels, straight lines and splines with curve smoothness 80), once on the original scale (Pearson) and once on percentile ranks (Spearman). Dashboards: **[Pearson dashboard link]** · **[Spearman dashboard link]**
+**Scatterplot matrices (ShowMyData):** made in ShowMyData's *Correlation: Multiple Measures* app.
+
+- Pearson (original scale) dashboard: [link](https://showmydata.shinyapps.io/multiplecorrelations/?color1=purple&color2=haash47E342&options=dotvisibility&dotsize=17&jitter_perc=35&dotopacity=50&cats=2&maxtintcorr=0.5&digits=2&stattextsize=1&lw=25&smoothness=80&cushion=10&variablenamesize=1&ticklabelsize=30&plotsize=100&dottype=16&upper=data&lower=stats&fit=both&filetype=png&spearman=FALSE&poly=FALSE&tint=TRUE&tint2=TRUE&setmaxtintcorr=FALSE&showp=FALSE&equateaxes=FALSE&datalink=https://goosheet/d/1wyPqKxqmLg7vLF6dIWPfy_MgF_tXr7r0sk4qbhK-1yE/edit?gid=319640088#gid=319640088)
+- Spearman (percentile ranks) dashboard: [link](https://showmydata.shinyapps.io/multiplecorrelations/?color1=purple&color2=haash47E342&options=perc&dotsize=17&jitter_perc=35&dotopacity=50&cats=2&maxtintcorr=0.5&digits=2&stattextsize=1&lw=25&smoothness=80&cushion=10&variablenamesize=1&ticklabelsize=30&plotsize=100&dottype=16&upper=data&lower=stats&fit=both&filetype=png&spearman=TRUE&poly=FALSE&tint=TRUE&tint2=TRUE&setmaxtintcorr=FALSE&showp=FALSE&equateaxes=FALSE&datalink=https://goosheet/d/1wyPqKxqmLg7vLF6dIWPfy_MgF_tXr7r0sk4qbhK-1yE/edit?gid=319640088#gid=319640088)
+- Data used for both: [showmydata_export.csv](showmydata_export.csv) (730 days, 8 variables), also as a [Google Sheet](https://docs.google.com/spreadsheets/d/1wyPqKxqmLg7vLF6dIWPfy_MgF_tXr7r0sk4qbhK-1yE/edit?usp=sharing)
+
+Settings: colored by strength of correlation, statistics in the lower panels, straight lines and splines (smoothness 80), filled points with jitter.
 
 ## Methods in brief
 
